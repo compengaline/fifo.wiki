@@ -23,3 +23,5 @@ Outro exemplo que pode ser usado é o da demanda de pedidos via e-comerce, os pr
 Segundo Tanenbaum, em seu livro Sistemas Operacionais Modernos, na página 161, "O sistema operacional mantém uma lista de todas as páginas atuais na memória, com a página mais antiga na cabeça da lista e a página que chegou mais recentemente situada no final dessa lista. Na ocorrência de uma falta de página, a primeira página da lista é removida e a nova página é adicionada no final da lista."
 
 É um algoritmo justo, pois quem faz a solicitação primeiro é atendido primeiro.
+
+[Vantagens e desvantagens](https://github.com/compengaline/fifo/wiki/FIFO-vantagens-desvantagens)
