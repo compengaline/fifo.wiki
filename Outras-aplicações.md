@@ -1,0 +1,1 @@
+FIFO tem aplicação em engenharia de produção.
