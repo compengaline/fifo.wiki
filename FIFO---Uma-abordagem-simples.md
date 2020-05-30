@@ -1,4 +1,4 @@
-![](https://github.com/compengaline/fifo/blob/master/fifo.jpg)**O que É fifo?**
+**O que É fifo?**
 
 Antes de entendermos o que é FIFO veremos um a breve introdução:
 
@@ -11,3 +11,5 @@ Antes de entendermos o que é FIFO veremos um a breve introdução:
 A estratégia de substituição FIFO
 
 A estratégia FIFO (First In First Out - “ primeiro que entra, primeiro que sai”) funciona da seguinte maneira: substitui a página que esteve na memória por mais tempo.
+
+![](https://github.com/compengaline/fifo/blob/master/fifo.jpg)
