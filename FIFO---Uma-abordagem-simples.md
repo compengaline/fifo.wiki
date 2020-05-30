@@ -1,4 +1,4 @@
-**O que É fifo?**
+![](https://github.com/compengaline/fifo/blob/master/fifo.jpg)**O que É fifo?**
 
 Antes de entendermos o que é FIFO veremos um a breve introdução:
 
