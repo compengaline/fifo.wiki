@@ -29,3 +29,5 @@ Segundo Tanenbaum, em seu livro Sistemas Operacionais Modernos, na página 161, 
 [Melhoramento](https://github.com/compengaline/fifo/wiki/FIFO-melhoramento)
 
 [Implementação](https://github.com/compengaline/fifo/wiki/FIFO-implementa%C3%A7%C3%A3o)
+
+[Outras aplicações](https://github.com/compengaline/fifo/wiki/Outras-aplica%C3%A7%C3%B5es)
