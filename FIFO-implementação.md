@@ -6,3 +6,5 @@ A implementação do FIFO é simples e fácil. Basta manter uma fila de todas as
 *swap: consiste em um tipo de cópia entre a memória principal (armazenamento primário) e o disco ( armazenamento secundário ou de apoio).
 
 Abaixo temos o código para implementação do FIFO :
+
+`[Código fifo](https://github.com/compengaline/fifo/blob/master/fifo.c)`
