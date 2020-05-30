@@ -7,4 +7,4 @@ A implementação do FIFO é simples e fácil. Basta manter uma fila de todas as
 
 Abaixo temos o código para implementação do FIFO :
 
-`[Código fifo](https://github.com/compengaline/fifo/blob/master/fifo.c)`
+[Código fifo](https://github.com/compengaline/fifo/blob/master/fifo.c)
