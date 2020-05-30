@@ -25,3 +25,5 @@ Segundo Tanenbaum, em seu livro Sistemas Operacionais Modernos, na página 161, 
 É um algoritmo justo, pois quem faz a solicitação primeiro é atendido primeiro.
 
 [Vantagens e desvantagens](https://github.com/compengaline/fifo/wiki/FIFO-vantagens-desvantagens)
+[Melhoramento](https://github.com/compengaline/fifo/wiki/FIFO-melhoramento)
+[Implementação](https://github.com/compengaline/fifo/wiki/FIFO-implementacao)
