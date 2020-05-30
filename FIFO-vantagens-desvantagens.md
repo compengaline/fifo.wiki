@@ -1,6 +1,6 @@
 **Vantagens:**
 
-A vantagem principal é sua simplicidade. O sistema operacional faz o reescalonamento apenas quando é absolutamente necessário. A sobrecarga estão é pequena.
+A vantagem principal é sua simplicidade. O sistema operacional faz o reescalonamento apenas quando é absolutamente necessário. A sobrecarga então é pequena.
 
 **Desvantagens:**
 
